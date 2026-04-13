@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 100% 97%;
+    --foreground: 0 0% 8%;
+
+    --card: 40 50% 95%;
+    --card-foreground: 0 0% 8%;
+
+    --popover: 40 100% 97%;
+    --popover-foreground: 0 0% 8%;
+
+    --primary: 102 25% 34%;
+    --primary-foreground: 40 100% 97%;
+
+    --secondary: 96 22% 58%;
+    --secondary-foreground: 0 0% 8%;
+
+    --muted: 34 30% 85%;
+    --muted-foreground: 0 0% 35%;
+
+    --accent: 34 30% 85%;
+    --accent-foreground: 0 0% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 34 20% 82%;
+    --input: 34 20% 82%;
+    --ring: 102 25% 34%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 40 50% 95%;
+    --sidebar-foreground: 0 0% 8%;
+    --sidebar-primary: 102 25% 34%;
+    --sidebar-primary-foreground: 40 100% 97%;
+    --sidebar-accent: 34 30% 85%;
+    --sidebar-accent-foreground: 0 0% 8%;
+    --sidebar-border: 34 20% 82%;
+    --sidebar-ring: 102 25% 34%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --gradient-sage: linear-gradient(135deg, hsl(102 25% 34%), hsl(96 22% 58%));
+    --gradient-warm: linear-gradient(135deg, hsl(40 100% 97%), hsl(34 30% 85%));
+    --gradient-hero: linear-gradient(180deg, hsl(102 25% 34%), hsl(96 22% 48%), hsl(102 25% 34%));
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .gradient-sage {
+    background: var(--gradient-sage);
+  }
+  .gradient-warm {
+    background: var(--gradient-warm);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+}
