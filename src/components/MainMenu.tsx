@@ -35,6 +35,9 @@ const MainMenu = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
       >
+        <h4 className="text-primary-foreground/60 font-body text-sm uppercase tracking-widest mb-4">
+          [Website in Progress]
+        </h4>
         <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary-foreground/30 shadow-xl mb-6">
           <img
             src={profilePhoto}
@@ -45,11 +48,12 @@ const MainMenu = () => {
           />
         </div>
         <h2 className="font-display text-4xl md:text-5xl font-semibold text-primary-foreground mb-2">
-          Tam
+          Tam Phan
         </h2>
         <p className="text-primary-foreground/80 font-body text-base md:text-lg text-center max-w-md leading-relaxed">
-          Graduating accounting student with a love for detail, creativity, and all things cozy. 
-          Ready to bring precision and heart to the world of finance.
+          I am a 4th-year Accounting major with a passion for consulting, tax, and cost management. 
+          As the Projects Director of Atkinson Professional Accounting Association (APAA), I love bringing students and industry professionals together through exciting events. My current experiences as a PASS Leader and Research Assistant at York University have ignited my love for problem-solving and helping others, as well as improved my skills in communication and leadership. 
+          With CPA and CFA designations in my sights, I’m eager to dive deeper into the financial world. Always curious and excited to learn new things, I’m all about growth, connection, and spreading positive energy!
         </p>
       </motion.div>
 

@@ -3,11 +3,11 @@ import PageLayout from "@/components/PageLayout";
 import { GraduationCap, Briefcase, Award } from "lucide-react";
 
 const education = [
-  { title: "Bachelor of Accounting", school: "University", year: "2022 – 2026", description: "Specializing in financial accounting and auditing." },
+  { title: "Bachelor of Commerce with Honours", school: "York University", year: "2021 – 2026", description: "Specializing in Accounting." },
 ];
 
 const experience = [
-  { title: "Accounting Intern", company: "Company Name", year: "Summer 2025", description: "Assisted with financial reporting and data analysis." },
+  //{ title: "", company: "Company Name", year: "Summer 2025", description: "Assisted with financial reporting and data analysis." },
 ];
 
 const skills = ["Financial Reporting", "Excel & Spreadsheets", "Data Analysis", "Attention to Detail", "Problem Solving", "Team Collaboration"];
