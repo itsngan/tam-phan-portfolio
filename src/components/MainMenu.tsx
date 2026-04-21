@@ -35,6 +35,9 @@ const MainMenu = () => {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
       >
+        <h4 className="text-primary-foreground/60 font-body text-sm uppercase tracking-widest mb-4">
+          [Website in Progress]
+        </h4>
         <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-primary-foreground/30 shadow-xl mb-6">
           <img
             src={profilePhoto}
@@ -45,11 +48,10 @@ const MainMenu = () => {
           />
         </div>
         <h2 className="font-display text-4xl md:text-5xl font-semibold text-primary-foreground mb-2">
-          Tam
+          Tam Phan
         </h2>
         <p className="text-primary-foreground/80 font-body text-base md:text-lg text-center max-w-md leading-relaxed">
-          Graduating accounting student with a love for detail, creativity, and all things cozy. 
-          Ready to bring precision and heart to the world of finance.
+          Hi! My name is Tam, I am a graduating student from the BComm Accounting program at York University. Welcome to my personal website! I made this page to share a more comprehensive view of who I am beyond just my resume!
         </p>
       </motion.div>
 
