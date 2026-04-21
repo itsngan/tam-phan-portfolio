@@ -51,9 +51,7 @@ const MainMenu = () => {
           Tam Phan
         </h2>
         <p className="text-primary-foreground/80 font-body text-base md:text-lg text-center max-w-md leading-relaxed">
-          I am a 4th-year Accounting major with a passion for consulting, tax, and cost management. 
-          As the Projects Director of Atkinson Professional Accounting Association (APAA), I love bringing students and industry professionals together through exciting events. My current experiences as a PASS Leader and Research Assistant at York University have ignited my love for problem-solving and helping others, as well as improved my skills in communication and leadership. 
-          With CPA and CFA designations in my sights, I’m eager to dive deeper into the financial world. Always curious and excited to learn new things, I’m all about growth, connection, and spreading positive energy!
+          Hi! My name is Tam, I am a graduating student from the BComm Accounting program at York University. Welcome to my personal website! I made this page to share a more comprehensive view of who I am beyond just my resume!
         </p>
       </motion.div>
 
